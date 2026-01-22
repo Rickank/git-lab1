@@ -1,4 +1,5 @@
 *.jar
 out/
-target/
+target/*
 !target/**/*.html
+!target/*/
