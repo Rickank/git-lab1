@@ -1,0 +1,35 @@
+git init
+git add README.md
+git commit -m "Initial commit"
+git checkout -b feature1
+git add README.md
+git commit -m "Change moose to mouse and add dog"
+git checkout main
+git add README.md
+git commit -m "Change moose to mammoth"
+git merge feature1
+git add README.md
+git commit -m "Merge feature1 with resolved conflicts"
+git tag extinct
+git reset --hard HEAD~1
+git branch feature2
+git add README.md
+git commit -m "Capitlize all animals"
+git checkout feature2
+git add fix1.txt
+git commit -m "Add fix1.txt"
+git add fix2.txt
+git commit -m "Add fix2.txt"
+git checkout main
+git cherry-pick 37c0b11
+git checkout -b cleanup_test
+git add README.md
+git commit -m "Add Bird"
+git add README.md
+git commit -m "Add Fish"
+git add README.md
+git commit -m "Add Snake"
+git rebase -i HEAD~3
+git add README.md
+git commit -m "Addid turtle"
+git commit --amend -m "Added turtle"
